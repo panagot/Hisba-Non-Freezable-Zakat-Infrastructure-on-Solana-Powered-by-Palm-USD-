@@ -38,7 +38,7 @@ const groups = [
       { label: "About Hisba", href: "/about" },
       { label: "Shariah Board", href: "/about#shariah" },
       { label: "FAQ", href: "/about#faq" },
-      { label: "Documentation", href: "#" },
+      { label: "Pitch Deck (PDF)", href: "/deck" },
     ],
   },
   {
@@ -88,7 +88,8 @@ export function Footer() {
                 <GithubIcon className="h-4 w-4" />
               </a>
               <a
-                href="#"
+                href="/deck"
+                aria-label="Open pitch deck"
                 className="rounded-md border border-[var(--border)] p-2 text-[var(--foreground-muted)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--foreground)]"
               >
                 <FileText className="h-4 w-4" />
